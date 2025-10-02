@@ -1,0 +1,29 @@
+<meta charset="UTF-8">
+<script>
+    let numero, r3, r2;
+
+    numero = Number(prompt("Qual o número escolhido?"));
+
+    r2 = numero % 2;
+
+    r3 = numero % 3;
+
+    if (r3 == 0 && r2 == 0) {
+        document.write("Seu número é múltiplo de 2 e 3!");
+    }
+    else {
+        if (r3 == 0) {
+            document.write("Seu número é múltiplo de 3!");
+
+        }
+        else {
+            if (r2 == 0) {
+                document.write("Seu número é múltiplo de 2!");
+
+            }
+            else {
+                document.write("Seu número não é múltiplo de 2 nem de 3");
+            }
+        }
+    }
+</script>
